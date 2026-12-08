@@ -1,0 +1,27 @@
+Bhagavad Gita Telugu data — source and license notices
+
+The gita-data.js bundle was adapted from:
+  https://github.com/sri-172/gita
+
+Telugu-script verses and Telugu translations are credited to Telugu Wikisource:
+  https://te.wikisource.org/
+The source dataset identifies this material as CC BY-SA 4.0, compiled in:
+  https://github.com/nvkudva/Bhagavad-Geeta
+License: https://creativecommons.org/licenses/by-sa/4.0/
+
+Telugu explanations include machine-translated commentary derived from:
+  https://github.com/vedicscriptures/bhagavad-gita
+The source dataset identifies the underlying commentary as GPL-3.0. The
+included explanation data is distributed with the GPL-3.0 license notice in
+LICENSE-GPL-3.0.txt.
+
+The data was normalized into a compact chapter/verse structure. Five missing
+Telugu explanations (6.38, 8.1, 8.5, 12.3, and 12.18) were written for this
+site. The Telugu verse text and translations remain under CC BY-SA 4.0; the
+machine-translated commentary remains subject to its GPL-3.0 source license.
+Retain these attributions and comply with both licenses when redistributing.
+
+The upstream source dataset contains 701 numbered entries, including an
+additional Chapter 13.1 entry. This site omits that entry and numbers the
+remaining Chapter 13 verses 13.1–13.34, following the traditional 700-verse
+count.

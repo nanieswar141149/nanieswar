@@ -1,0 +1,430 @@
+{
+  "chapter": 4,
+  "verse_count": 42,
+  "source_archive": "chapter 4.zip",
+  "intro_treatment": "00_intro.m4a is prepended only to verse 4.1, followed by sloka_01.m4a. Verses 4.2-4.42 use sloka_02.m4a-sloka_42.m4a directly.",
+  "audio_format": "MP3 playback copies generated from the original M4A/AAC audio using libmp3lame quality level 2; source audio is preserved in chapter-04-parts.",
+  "source_file_count": 43,
+  "verses": [
+    {
+      "chapter": 4,
+      "verse": 1,
+      "file": "audio/chapter-04-slokas/shloka-01.mp3",
+      "intro_source": "audio/chapter-04-parts/00_intro.m4a",
+      "verse_source": "audio/chapter-04-parts/sloka_01.m4a",
+      "intro_prepended": true,
+      "duration_seconds": 29.9,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 2,
+      "file": "audio/chapter-04-slokas/shloka-02.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_02.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.85,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 3,
+      "file": "audio/chapter-04-slokas/shloka-03.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_03.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 15.19,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 4,
+      "file": "audio/chapter-04-slokas/shloka-04.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_04.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 19.86,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 5,
+      "file": "audio/chapter-04-slokas/shloka-05.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_05.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.29,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 6,
+      "file": "audio/chapter-04-slokas/shloka-06.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_06.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.43,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 7,
+      "file": "audio/chapter-04-slokas/shloka-07.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_07.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.74,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 8,
+      "file": "audio/chapter-04-slokas/shloka-08.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_08.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.54,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 9,
+      "file": "audio/chapter-04-slokas/shloka-09.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_09.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.61,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 10,
+      "file": "audio/chapter-04-slokas/shloka-10.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_10.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 15.2,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 11,
+      "file": "audio/chapter-04-slokas/shloka-11.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_11.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.83,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 12,
+      "file": "audio/chapter-04-slokas/shloka-12.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_12.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 15.11,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 13,
+      "file": "audio/chapter-04-slokas/shloka-13.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_13.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 12.68,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 14,
+      "file": "audio/chapter-04-slokas/shloka-14.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_14.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.76,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 15,
+      "file": "audio/chapter-04-slokas/shloka-15.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_15.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.8,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 16,
+      "file": "audio/chapter-04-slokas/shloka-16.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_16.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 15.7,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 17,
+      "file": "audio/chapter-04-slokas/shloka-17.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_17.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.34,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 18,
+      "file": "audio/chapter-04-slokas/shloka-18.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_18.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.76,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 19,
+      "file": "audio/chapter-04-slokas/shloka-19.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_19.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 15.11,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 20,
+      "file": "audio/chapter-04-slokas/shloka-20.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_20.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.7,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 21,
+      "file": "audio/chapter-04-slokas/shloka-21.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_21.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.56,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 22,
+      "file": "audio/chapter-04-slokas/shloka-22.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_22.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.9,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 23,
+      "file": "audio/chapter-04-slokas/shloka-23.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_23.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.54,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 24,
+      "file": "audio/chapter-04-slokas/shloka-24.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_24.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.76,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 25,
+      "file": "audio/chapter-04-slokas/shloka-25.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_25.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.93,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 26,
+      "file": "audio/chapter-04-slokas/shloka-26.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_26.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 15.03,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 27,
+      "file": "audio/chapter-04-slokas/shloka-27.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_27.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.91,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 28,
+      "file": "audio/chapter-04-slokas/shloka-28.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_28.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 15.4,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 29,
+      "file": "audio/chapter-04-slokas/shloka-29.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_29.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.34,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 30,
+      "file": "audio/chapter-04-slokas/shloka-30.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_30.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.22,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 31,
+      "file": "audio/chapter-04-slokas/shloka-31.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_31.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.73,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 32,
+      "file": "audio/chapter-04-slokas/shloka-32.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_32.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 15.15,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 33,
+      "file": "audio/chapter-04-slokas/shloka-33.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_33.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.92,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 34,
+      "file": "audio/chapter-04-slokas/shloka-34.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_34.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 13.79,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 35,
+      "file": "audio/chapter-04-slokas/shloka-35.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_35.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.41,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 36,
+      "file": "audio/chapter-04-slokas/shloka-36.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_36.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.09,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 37,
+      "file": "audio/chapter-04-slokas/shloka-37.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_37.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.05,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 38,
+      "file": "audio/chapter-04-slokas/shloka-38.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_38.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 12.67,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 39,
+      "file": "audio/chapter-04-slokas/shloka-39.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_39.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.68,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 40,
+      "file": "audio/chapter-04-slokas/shloka-40.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_40.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 14.5,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 41,
+      "file": "audio/chapter-04-slokas/shloka-41.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_41.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 12.69,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    },
+    {
+      "chapter": 4,
+      "verse": 42,
+      "file": "audio/chapter-04-slokas/shloka-42.mp3",
+      "intro_source": null,
+      "verse_source": "audio/chapter-04-parts/sloka_42.m4a",
+      "intro_prepended": false,
+      "duration_seconds": 15.26,
+      "verification_status": "SOURCE_ORDER_APPLIED_NOT_CONTENT_TRANSCRIBED"
+    }
+  ]
+}
